@@ -1,6 +1,6 @@
 # Privacy policy of Secrets
 
-Last changed: 2026-12-27
+Last changed: 2026-12-31
 
 Secrets is a browser extension for passwords. It is a modified version of the open source Bitwarden® browser extension, created by Bitwarden, Inc., under the same license (GPL-3.0), and is not affiliated with or endorsed by Bitwarden, Inc. This policy covers the extension, not the server your account is on: that has its own. It is offered by gfordinal.
 
@@ -19,11 +19,12 @@ Questions: [Issues](https://github.com/gfordinal/secrets-extension/issues) of th
 | Your account: email address, server address, sign-in tokens | to sign in and sync | on your device and on your server |
 | Your master password | to unlock the vault | in memory only, while it is used; the server receives a hash derived from it, never the password |
 | Your vault: logins, passwords, passkeys, one-time code keys, notes, cards, identities, bank details, attachments | to show, fill and save them | encrypted on your device and on your server |
-| Forms on the pages you open (field names, and what you typed when you submit a login, address, card or IBAN form) | to fill fields and to offer to save | in memory on your device, until you save it or dismiss it, at most 10 minutes for addresses, cards and IBANs, and it is cleared when the vault locks. The card's security code is never offered for saving by this prompt |
+| Forms on the pages you open (field names, and what you typed when you submit a login, address, card or IBAN form) | to fill fields, to offer to save, and to notice whether the site accepted a saved password | in memory on your device, until you save it or dismiss it, at most 10 minutes for addresses, cards and IBANs and for noticing an accepted password, and it is cleared when the vault locks. The card's security code is never offered for saving by this prompt |
+| When a saved password last signed you in (the internal number of the login and a time, no address, name or password) | to show the login that works first, and to offer to archive the older ones | on your device only, also after you log out. Nothing is noted before you clicked "OK" in the note about it or "Agree and continue" on the first page, or switched it on in the settings. Switching off "Remember which passwords worked" deletes the times of that account. Private windows are left out |
 | Addresses of the pages you open | to find the logins that belong to the page | compared on your device; an address becomes part of a login only when you save it |
 | Names and passwords for sites that ask with the browser's own sign-in window | to answer it, only for logins where you switched this on | from your vault to that site |
 | Clipboard | to copy what you choose and to clear it later, if you set a time. To clear it safely the extension checks whether the clipboard still holds the copied value | on your device |
-| Settings, last used dates, a time stamp of the last page of the popup | to work as you set it | on your device; a few settings are part of your account |
+| Settings, last used dates, a time stamp of the last page of the popup, the height of the sign-in pages | to work as you set it | on your device; a few settings are part of your account |
 
 If you set "Session timeout" to "Never", the key that opens your vault is stored on your device, so anyone with access to your device's files could open the vault.
 
@@ -68,7 +69,7 @@ Vault contents are encrypted on your device before they are sent or stored. The 
 
 ## Deleting your data
 
-"Log out" removes the vault from this device; removing the extension removes everything it stored in the browser. What is on your server is deleted there: ask whoever runs it.
+"Log out" removes the vault from this device. The times at which saved passwords signed you in stay, so that they are there when you log in again; switching off "Remember which passwords worked" in the settings deletes those of your account. Removing the extension removes everything it stored in the browser. What is on your server is deleted there: ask whoever runs it.
 
 ## Changes
 
